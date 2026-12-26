@@ -1,0 +1,85 @@
+{
+  "api": "https://api.inaturalist.org/v1",
+  "quality_grade": "research",
+  "photo_license_filter": [
+    "cc0",
+    "cc-by",
+    "cc-by-sa"
+  ],
+  "metadata_limit_per_class": 100,
+  "image_downloaded": false,
+  "classes": [
+    {
+      "class_name": "Chinee apple",
+      "scientific_name": "Ziziphus mauritiana",
+      "taxon_id": 123697,
+      "rank": "species",
+      "research_grade_observations_with_licensed_photos": 138,
+      "observations_listed_in_metadata": 100,
+      "licensed_photo_records_listed": 259
+    },
+    {
+      "class_name": "Lantana",
+      "scientific_name": "Lantana camara",
+      "taxon_id": 50333,
+      "rank": "species",
+      "research_grade_observations_with_licensed_photos": 6688,
+      "observations_listed_in_metadata": 100,
+      "licensed_photo_records_listed": 154
+    },
+    {
+      "class_name": "Parkinsonia",
+      "scientific_name": "Parkinsonia aculeata",
+      "taxon_id": 62829,
+      "rank": "species",
+      "research_grade_observations_with_licensed_photos": 2510,
+      "observations_listed_in_metadata": 100,
+      "licensed_photo_records_listed": 230
+    },
+    {
+      "class_name": "Parthenium",
+      "scientific_name": "Parthenium hysterophorus",
+      "taxon_id": 126424,
+      "rank": "species",
+      "research_grade_observations_with_licensed_photos": 2869,
+      "observations_listed_in_metadata": 100,
+      "licensed_photo_records_listed": 175
+    },
+    {
+      "class_name": "Prickly acacia",
+      "scientific_name": "Vachellia nilotica",
+      "taxon_id": 557826,
+      "rank": "species",
+      "research_grade_observations_with_licensed_photos": 219,
+      "observations_listed_in_metadata": 100,
+      "licensed_photo_records_listed": 218
+    },
+    {
+      "class_name": "Rubber vine",
+      "scientific_name": "Cryptostegia grandiflora",
+      "taxon_id": 84815,
+      "rank": "species",
+      "research_grade_observations_with_licensed_photos": 215,
+      "observations_listed_in_metadata": 100,
+      "licensed_photo_records_listed": 245
+    },
+    {
+      "class_name": "Siam weed",
+      "scientific_name": "Chromolaena odorata",
+      "taxon_id": 199400,
+      "rank": "species",
+      "research_grade_observations_with_licensed_photos": 2295,
+      "observations_listed_in_metadata": 100,
+      "licensed_photo_records_listed": 156
+    },
+    {
+      "class_name": "Snake weed",
+      "scientific_name": "Stachytarpheta",
+      "taxon_id": 83139,
+      "rank": "genus",
+      "research_grade_observations_with_licensed_photos": 1513,
+      "observations_listed_in_metadata": 100,
+      "licensed_photo_records_listed": 207
+    }
+  ]
+}

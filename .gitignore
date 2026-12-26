@@ -1,0 +1,81 @@
+# Python environments and generated files
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Model weights and training checkpoints
+checkpoints/
+finetune_checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+*.h5
+*.keras
+*.model
+*.weights
+
+# Dataset images and downloaded archives; keep the small label/split CSV files
+dataset/archive (1)/images/
+dataset/**/images/
+*.zip
+*.z[0-9][0-9]
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+
+# Locally collected external image sets
+external_test_images/
+external_finetune_images/
+external_final_test/
+DeepWeeds_Training_Reports/test_images
+DeepWeeds_Training_Reports/external_weed.png
+
+# Optional row-level external data with image-level or third-party attribution
+results/external_evaluation/external_evaluation_results.csv
+results/inaturalist_external/*metadata.csv
+
+# Frontend dependencies and generated bundles
+node_modules/
+frontend/.vite/
+
+# Local configuration, credentials, and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+*.secret
+credentials.json
+secrets.*
+
+# Editor, operating-system, and temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+*.log
+*.tmp
+*.temp
+*.swp

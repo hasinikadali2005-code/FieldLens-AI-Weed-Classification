@@ -1,0 +1,10 @@
+actual\predicted,Chinee apple,Lantana,Parkinsonia,Parthenium,Prickly acacia,Rubber vine,Siam weed,Snake weed,Negative
+Chinee apple,2,0,0,1,0,0,0,0,3
+Lantana,0,4,0,0,0,0,0,0,2
+Parkinsonia,0,0,0,0,0,0,0,0,4
+Parthenium,1,0,0,3,0,0,0,0,4
+Prickly acacia,0,0,0,0,0,0,0,0,5
+Rubber vine,1,0,0,0,0,0,0,0,3
+Siam weed,1,1,0,2,0,0,0,0,4
+Snake weed,0,4,0,0,0,0,0,1,2
+Negative,0,1,0,0,0,1,0,0,6

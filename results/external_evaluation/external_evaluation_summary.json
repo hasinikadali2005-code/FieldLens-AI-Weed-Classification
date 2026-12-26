@@ -1,0 +1,75 @@
+{
+  "total_images": 56,
+  "total_correct": 16,
+  "total_incorrect": 40,
+  "overall_accuracy_percent": 28.57,
+  "per_class_accuracy": [
+    {
+      "class_id": 0,
+      "class_name": "Chinee apple",
+      "correct": 2,
+      "support": 6,
+      "accuracy_percent": 33.33
+    },
+    {
+      "class_id": 1,
+      "class_name": "Lantana",
+      "correct": 4,
+      "support": 6,
+      "accuracy_percent": 66.67
+    },
+    {
+      "class_id": 2,
+      "class_name": "Parkinsonia",
+      "correct": 0,
+      "support": 4,
+      "accuracy_percent": 0.0
+    },
+    {
+      "class_id": 3,
+      "class_name": "Parthenium",
+      "correct": 3,
+      "support": 8,
+      "accuracy_percent": 37.5
+    },
+    {
+      "class_id": 4,
+      "class_name": "Prickly acacia",
+      "correct": 0,
+      "support": 5,
+      "accuracy_percent": 0.0
+    },
+    {
+      "class_id": 5,
+      "class_name": "Rubber vine",
+      "correct": 0,
+      "support": 4,
+      "accuracy_percent": 0.0
+    },
+    {
+      "class_id": 6,
+      "class_name": "Siam weed",
+      "correct": 0,
+      "support": 8,
+      "accuracy_percent": 0.0
+    },
+    {
+      "class_id": 7,
+      "class_name": "Snake weed",
+      "correct": 1,
+      "support": 7,
+      "accuracy_percent": 14.29
+    },
+    {
+      "class_id": 8,
+      "class_name": "Negative",
+      "correct": 6,
+      "support": 8,
+      "accuracy_percent": 75.0
+    }
+  ],
+  "target_weeds_incorrectly_classified_as_negative": 27,
+  "per_class_csv": "results/external_evaluation/external_evaluation_per_class.csv",
+  "confusion_matrix_csv": "results/external_evaluation/external_evaluation_confusion_matrix.csv",
+  "summary_json": "results/external_evaluation/external_evaluation_summary.json"
+}

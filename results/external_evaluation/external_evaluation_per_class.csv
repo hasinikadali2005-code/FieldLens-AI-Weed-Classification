@@ -1,0 +1,10 @@
+class_id,class_name,correct,support,accuracy_percent
+0,Chinee apple,2,6,33.33
+1,Lantana,4,6,66.67
+2,Parkinsonia,0,4,0.0
+3,Parthenium,3,8,37.5
+4,Prickly acacia,0,5,0.0
+5,Rubber vine,0,4,0.0
+6,Siam weed,0,8,0.0
+7,Snake weed,1,7,14.29
+8,Negative,6,8,75.0
